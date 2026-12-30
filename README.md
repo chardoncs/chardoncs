@@ -13,6 +13,8 @@ Currently working on: Useless side projects, learning game dev, trying NixOS
 
 ### Stats
 
+> Vibed repos excluded!
+
 ![](https://raw.githubusercontent.com/chardoncs/github-stats/refs/heads/master/generated/overview.svg#gh-dark-mode-only)
 ![](https://raw.githubusercontent.com/chardoncs/github-stats/refs/heads/master/generated/overview.svg#gh-light-mode-only)
 ![](https://raw.githubusercontent.com/chardoncs/github-stats/refs/heads/master/generated/languages.svg#gh-dark-mode-only)
